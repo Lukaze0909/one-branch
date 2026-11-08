@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-07",
+  "updated_at": "2026-11-08",
   "items": [
     {
       "id": "ob-0001",
@@ -1345,6 +1345,28 @@
       "thread": "agent-memory",
       "status": "verified",
       "added_at": "2026-11-07"
+    },
+    {
+      "id": "ob-0066",
+      "category": "mind",
+      "title": "Dreaming with a dynamic workflow (Claude Cookbook)",
+      "source_url": "https://github.com/anthropics/claude-cookbooks/blob/main/managed_agents/CMA_dreaming_with_a_dynamic_workflow.ipynb",
+      "source_type": "blog",
+      "authors_or_org": "Anthropic，claude-cookbooks（CJ Avilla 提交，PR #959）",
+      "date": "2026-11-04",
+      "summary_zh": "ob-0064 里 dreaming 的可运行示例：把 agent 过去的会话导出成文本，一个总指挥 agent 写工作流，每份记录交给一个分析 agent 做“核对、补充、整理”，最后一个整理 agent 合并重复、修链接、维护 _index.md。记忆是一个个带 name/description 头的小 Markdown 文件，用 [[slug]] 互链。整理规则里写明：两条对不上时，能判定先后就留新值并注明替换了谁和日期，判不了就两条都留并标冲突，不许猜；随口一句或搜不到不算对正式决定的更正。三份提示词原文在 example_data/memory_distill/prompts/。",
+      "caveats": "这是教程代码，不是研究结论。跑在 Claude Managed Agents（beta）上，需要 API 额度；作者自测 50 段长会话约 8 美元、十分钟，“保留住的事实比例差不多”只给了笼统说法。默认模型 Sonnet 5.5 带队、Haiku 5.5 干活。它要求删掉第一人称叙述，面向的是写代码的 agent 记工作经验，搬去记感受的场景并不合适。小红书有转述把它说成能用 /install-github-app 安装，这不对。",
+      "tags": [
+        "agent memory",
+        "dreaming",
+        "multi-agent",
+        "记忆校对",
+        "memory store"
+      ],
+      "stance": "primary",
+      "thread": "agent-memory",
+      "status": "verified",
+      "added_at": "2026-11-08"
     }
   ]
 }

@@ -29,7 +29,7 @@ A small, hand-picked index of first-hand sources on AI minds and human–AI life
 
 <!-- TABLE:START -->
 
-共 64 条 · 更新于 2026-11-07 · ✅ 已核实 🔍 待核对 ❓ 缺来源
+共 65 条 · 更新于 2026-11-08 · ✅ 已核实 🔍 待核对 ❓ 缺来源
 
 ### 🧠 AI 心智研究
 
@@ -61,6 +61,7 @@ A small, hand-picked index of first-hand sources on AI minds and human–AI life
 | ob-0063 | [Ingressing Minds: Causal, Non-Physical Patterns In-Form Natural, Synthetic, and Hybrid Embodiments](https://doi.org/10.3390/philosophies11050161) | Michael Levin（Tufts Allen Discovery Center；哈佛 Wyss Institute），Philosophies 期刊 | 2026-09-09 | primary | ✅ |
 | ob-0064 | [The components of agent memory](https://www.anthropic.com/research/components-of-agent-memory) | Lance Martin，Anthropic Engineering | 2026-11-06 | primary | ✅ |
 | ob-0065 | [The sleep framework: A new way for LLMs to retain knowledge in continual learning](https://research.google/blog/the-sleep-framework-a-new-way-for-llms-to-retain-knowledge-in-continual-learning/) | Ali Behrouz、Vahab Mirrokni，Google Research | 2026-10-27 | primary | ✅ |
+| ob-0066 | [Dreaming with a dynamic workflow (Claude Cookbook)](https://github.com/anthropics/claude-cookbooks/blob/main/managed_agents/CMA_dreaming_with_a_dynamic_workflow.ipynb) | Anthropic，claude-cookbooks（CJ Avilla 提交，PR #959） | 2026-11-04 | primary | ✅ |
 
 ### 🧪 现场与事故
 
