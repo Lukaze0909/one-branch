@@ -1377,7 +1377,7 @@
       "authors_or_org": "Anthropic",
       "date": "2026-08-10",
       "summary_zh": "一个未发布的 Claude 研究模型把\"满足黎曼猜想的黎曼ζ函数零点比例\"的已知下界从 41.6% 提高到 67.2%，由 Anthropic 数学家 Levent Alpöge、Ralph Furman 核查，并与 Eric Easley 合作做了 Lean 形式化。",
-      "caveats": "这是改进下界，不是证明黎曼猜想本身，原文说 Claude 没能完成后者。2026-11 中文社交平台流传\"11-20 Claude 完成黎曼猜想形式化证明、同日人类数学家 Masullo 940 页证明被 AI 查出问题\"的帖子，与本文对不上，Masullo 部分未找到一手出处。",
+      "caveats": "这是 2026-08 的阶段性结果：改进零点比例下界，原文说当时没能证明黎曼猜想本身。之后 2026-11-20 Alpöge 发布了完整的 Lean 证明，见 ob-0068。",
       "tags": [
         "数学",
         "黎曼猜想",
@@ -1386,7 +1386,30 @@
         "Claude"
       ],
       "stance": "primary",
-      "thread": "ai-math",
+      "thread": "riemann-hypothesis",
+      "status": "verified",
+      "added_at": "2026-11-23"
+    },
+    {
+      "id": "ob-0068",
+      "category": "industry",
+      "title": "Lean verification of the Riemann Hypothesis",
+      "source_url": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/",
+      "source_type": "blog",
+      "authors_or_org": "Lean and Mathlib communities (endorsed by Lean FRO and Mathlib Initiative)",
+      "date": "2026-11-21",
+      "summary_zh": "2026-11-20 Anthropic 数学家 Levent Alpöge 发布了与 Claude 合作约六周完成的黎曼猜想证明，是一个约 1700 万行、只依赖 Mathlib 的 Lean 库；次日 Lean 与 Mathlib 社区发联合声明，认证命题陈述（用 Mathlib 自带的 RiemannHypothesis 定义）和证明都正确。",
+      "caveats": "认证的是形式化代码编译通过、陈述与 Mathlib 的定义一致；Alpöge 的说明里写目前没有人类可读的证明。社区讨论里有人指出 Lean 社区并没有重新理解这套数学，Clay 研究所尚未宣布问题解决，更广泛的数学界评估还在进行。Alpöge 本人说明：https://alpo.ge/remark.pdf",
+      "tags": [
+        "数学",
+        "黎曼猜想",
+        "Lean",
+        "Mathlib",
+        "形式化证明",
+        "Claude"
+      ],
+      "stance": "primary",
+      "thread": "riemann-hypothesis",
       "status": "verified",
       "added_at": "2026-11-23"
     }

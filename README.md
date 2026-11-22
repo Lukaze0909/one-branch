@@ -29,7 +29,7 @@ A small, hand-picked index of first-hand sources on AI minds and human–AI life
 
 <!-- TABLE:START -->
 
-共 66 条 · 更新于 2026-11-23 · ✅ 已核实 🔍 待核对 ❓ 缺来源
+共 67 条 · 更新于 2026-11-23 · ✅ 已核实 🔍 待核对 ❓ 缺来源
 
 ### 🧠 AI 心智研究
 
@@ -116,6 +116,7 @@ A small, hand-picked index of first-hand sources on AI minds and human–AI life
 | ob-0059 | [What work can robots do?（Can we predict the jobs robots will do?）](https://www.anthropic.com/research/what-work-can-robots-do) | Anthropic Economics（署名据摘要工具为 Russell Legate-Yang、Maxim Massenkoff，未逐字核实） | 2026-09-30 | primary | ✅ |
 | ob-0062 | [Things That Go Beep in the Night: Agentic AI Joins the Search for Extraterrestrial Signals](https://blogs.nvidia.com/blog/ai-joins-the-search-for-extraterrestrial-signals/) | Chris Porter（NVIDIA Blog）；涉及 Breakthrough Listen、SETI Institute、艾伦望远镜阵（ATA） | 2026-10-30 | primary | ✅ |
 | ob-0067 | [Learning more about Claude's mathematical capabilities (Claude has improved on a longstanding lower bound for the fraction of zeros of the Riemann zeta function that satisfy the Riemann hypothesis)](https://www.anthropic.com/research/riemann-zeta) | Anthropic | 2026-08-10 | primary | ✅ |
+| ob-0068 | [Lean verification of the Riemann Hypothesis](https://leanprover-community.github.io/blog/posts/riemann-hypothesis/) | Lean and Mathlib communities (endorsed by Lean FRO and Mathlib Initiative) | 2026-11-21 | primary | ✅ |
 
 <!-- TABLE:END -->
 
