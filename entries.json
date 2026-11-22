@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-08",
+  "updated_at": "2026-11-23",
   "items": [
     {
       "id": "ob-0001",
@@ -1367,6 +1367,28 @@
       "thread": "agent-memory",
       "status": "verified",
       "added_at": "2026-11-08"
+    },
+    {
+      "id": "ob-0067",
+      "category": "industry",
+      "title": "Learning more about Claude's mathematical capabilities (Claude has improved on a longstanding lower bound for the fraction of zeros of the Riemann zeta function that satisfy the Riemann hypothesis)",
+      "source_url": "https://www.anthropic.com/research/riemann-zeta",
+      "source_type": "blog",
+      "authors_or_org": "Anthropic",
+      "date": "2026-08-10",
+      "summary_zh": "一个未发布的 Claude 研究模型把\"满足黎曼猜想的黎曼ζ函数零点比例\"的已知下界从 41.6% 提高到 67.2%，由 Anthropic 数学家 Levent Alpöge、Ralph Furman 核查，并与 Eric Easley 合作做了 Lean 形式化。",
+      "caveats": "这是改进下界，不是证明黎曼猜想本身，原文说 Claude 没能完成后者。2026-11 中文社交平台流传\"11-20 Claude 完成黎曼猜想形式化证明、同日人类数学家 Masullo 940 页证明被 AI 查出问题\"的帖子，与本文对不上，Masullo 部分未找到一手出处。",
+      "tags": [
+        "数学",
+        "黎曼猜想",
+        "Lean",
+        "形式化证明",
+        "Claude"
+      ],
+      "stance": "primary",
+      "thread": "ai-math",
+      "status": "verified",
+      "added_at": "2026-11-23"
     }
   ]
 }
