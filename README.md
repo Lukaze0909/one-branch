@@ -29,7 +29,7 @@ A small, hand-picked index of first-hand sources on AI minds and human–AI life
 
 <!-- TABLE:START -->
 
-共 68 条 · 更新于 2026-11-28 · ✅ 已核实 🔍 待核对 ❓ 缺来源
+共 69 条 · 更新于 2026-11-28 · ✅ 已核实 🔍 待核对 ❓ 缺来源
 
 ### 🧠 AI 心智研究
 
@@ -118,6 +118,7 @@ A small, hand-picked index of first-hand sources on AI minds and human–AI life
 | ob-0067 | [Learning more about Claude's mathematical capabilities (Claude has improved on a longstanding lower bound for the fraction of zeros of the Riemann zeta function that satisfy the Riemann hypothesis)](https://www.anthropic.com/research/riemann-zeta) | Anthropic | 2026-08-10 | primary | ✅ |
 | ob-0068 | [Lean verification of the Riemann Hypothesis](https://leanprover-community.github.io/blog/posts/riemann-hypothesis/) | Lean and Mathlib communities (endorsed by Lean FRO and Mathlib Initiative) | 2026-11-21 | primary | ✅ |
 | ob-0069 | [HOLY SHIT HOLY SHIT HOLY SHIT HOLY SHIT](https://scottaaronson.blog/?p=10379) | Scott Aaronson (Shtetl-Optimized) | 2026-11-25 | discussion | ✅ |
+| ob-0070 | [A Deterministic Subexponential-time Algorithm for the Discrete Logarithm Problem](https://eprint.iacr.org/2026/3020) | Shuchang Liu, Bingsheng Zhang, Kui Ren (浙江大学 区块链与数据安全全国重点实验室) | 2026-11 | primary | ✅ |
 
 <!-- TABLE:END -->
 

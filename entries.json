@@ -1435,6 +1435,29 @@
       "thread": "riemann-hypothesis",
       "status": "verified",
       "added_at": "2026-11-28"
+    },
+    {
+      "id": "ob-0070",
+      "category": "industry",
+      "title": "A Deterministic Subexponential-time Algorithm for the Discrete Logarithm Problem",
+      "source_url": "https://eprint.iacr.org/2026/3020",
+      "source_type": "preprint",
+      "authors_or_org": "Shuchang Liu, Bingsheng Zhang, Kui Ren (浙江大学 区块链与数据安全全国重点实验室)",
+      "date": "2026-11",
+      "summary_zh": "IACR ePrint 预印本：在假设 OpenAI 2026-10 的 Cauchy–Hermite 布尔张量收缩构造成立的前提下，给出一个确定性算法，在素域乘法群和素数阶椭圆曲线上解离散对数，最坏情况时间 2^{O(b/√loglog b)}=p^{o(1)}（亚指数），不依赖 GRH 和光滑性启发式。摘要还写明：2026-10 指数时间假设（ETH）被推翻后，Akshima 等和 Kaarelson 已给出椭圆曲线离散对数的拉斯维加斯型亚指数算法。",
+      "caveats": "预印本，未经同行评审；结果是条件性的（依赖 OpenAI 的构造）；亚指数是渐近量级，常数和对现役参数（如 256 位曲线）的实际代价摘要里没有给出，不能直接等同于“ECC 已被破解”。和 ob-0069 Aaronson 提到的“密码学重磅”传言是否同一件事不明。",
+      "tags": [
+        "密码学",
+        "离散对数",
+        "椭圆曲线",
+        "ETH",
+        "亚指数算法",
+        "AI数学"
+      ],
+      "stance": "primary",
+      "thread": "riemann-hypothesis",
+      "status": "verified",
+      "added_at": "2026-11-28"
     }
   ]
 }
