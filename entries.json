@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-23",
+  "updated_at": "2026-11-28",
   "items": [
     {
       "id": "ob-0001",
@@ -1412,6 +1412,29 @@
       "thread": "riemann-hypothesis",
       "status": "verified",
       "added_at": "2026-11-23"
+    },
+    {
+      "id": "ob-0069",
+      "category": "industry",
+      "title": "HOLY SHIT HOLY SHIT HOLY SHIT HOLY SHIT",
+      "source_url": "https://scottaaronson.blog/?p=10379",
+      "source_type": "blog",
+      "authors_or_org": "Scott Aaronson (Shtetl-Optimized)",
+      "date": "2026-11-25",
+      "summary_zh": "Aaronson 说自己之前的文章没能充分表达正在发生的事：继 Alpöge/Anthropic 的黎曼猜想证明、OpenAI 与 Anthropic 的 VP≠VNP 证明之后，OpenAI 又声称证明矩阵乘法指数 ω 恰为 9/4，以及傅里叶变换线性门数的新界。文中回应密码学传言：他“从多个可靠来源几乎确定”AI 实验室手里压着该领域的一个或多个重磅结果，但在看到细节或实验室的人亲口确认前，对其具体内容把握小得多。",
+      "caveats": "密码学部分是二手传闻，Aaronson 本人未见细节；截至 2026-11-25 没有实验室公开确认，也没有多项式时间大数分解论文发表。网上流传的“御二家能多项式分解大数”是把这段话说得更满的版本。ω=9/4 等是“OpenAI 声称”，社区审查进行中。前一天的帖子 https://scottaaronson.blog/?p=10362 讲 VP≠VNP。",
+      "tags": [
+        "密码学",
+        "大数分解",
+        "VP≠VNP",
+        "矩阵乘法",
+        "Aaronson",
+        "AI数学"
+      ],
+      "stance": "discussion",
+      "thread": "riemann-hypothesis",
+      "status": "verified",
+      "added_at": "2026-11-28"
     }
   ]
 }
