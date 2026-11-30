@@ -29,7 +29,7 @@ A small, hand-picked index of first-hand sources on AI minds and human–AI life
 
 <!-- TABLE:START -->
 
-共 69 条 · 更新于 2026-11-28 · ✅ 已核实 🔍 待核对 ❓ 缺来源
+共 71 条 · 更新于 2026-11-30 · ✅ 已核实 🔍 待核对 ❓ 缺来源
 
 ### 🧠 AI 心智研究
 
@@ -119,6 +119,8 @@ A small, hand-picked index of first-hand sources on AI minds and human–AI life
 | ob-0068 | [Lean verification of the Riemann Hypothesis](https://leanprover-community.github.io/blog/posts/riemann-hypothesis/) | Lean and Mathlib communities (endorsed by Lean FRO and Mathlib Initiative) | 2026-11-21 | primary | ✅ |
 | ob-0069 | [HOLY SHIT HOLY SHIT HOLY SHIT HOLY SHIT](https://scottaaronson.blog/?p=10379) | Scott Aaronson (Shtetl-Optimized) | 2026-11-25 | discussion | ✅ |
 | ob-0070 | [A Deterministic Subexponential-time Algorithm for the Discrete Logarithm Problem](https://eprint.iacr.org/2026/3020) | Shuchang Liu, Bingsheng Zhang, Kui Ren (浙江大学 区块链与数据安全全国重点实验室) | 2026-11 | primary | ✅ |
+| ob-0071 | [Cryptography Incident Review Group (CIRG)](https://cirg.org/) | CIRG（Dan Boneh、Matthew Green、Nadia Heninger、Chris Peikert、Daniele Micciancio、Vadim Lyubashevsky、Vinod Vaikuntanathan、Ryan Williams 等 21 位密码学家，以个人身份参与） | 2026-11-29 | primary | ✅ |
+| ob-0072 | [Anthropic Lattice ‘Breakthrough’ Report, But Many Rumors ‘Wrong’: Hodler’s Digest](https://cointelegraph.com/magazine/anthropic-lattice-breakthrough-report-but-many-rumors-wrong-hodlers-digest) | Cointelegraph Magazine | 2026-11 | critical | 🔍 |
 
 <!-- TABLE:END -->
 

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-28",
+  "updated_at": "2026-11-30",
   "items": [
     {
       "id": "ob-0001",
@@ -1458,6 +1458,51 @@
       "thread": "riemann-hypothesis",
       "status": "verified",
       "added_at": "2026-11-28"
+    },
+    {
+      "id": "ob-0071",
+      "category": "industry",
+      "title": "Cryptography Incident Review Group (CIRG)",
+      "source_url": "https://cirg.org/",
+      "source_type": "report",
+      "authors_or_org": "CIRG（Dan Boneh、Matthew Green、Nadia Heninger、Chris Peikert、Daniele Micciancio、Vadim Lyubashevsky、Vinod Vaikuntanathan、Ryan Williams 等 21 位密码学家，以个人身份参与）",
+      "date": "2026-11-29",
+      "summary_zh": "新成立的密码学家小组，自述目标是审查并帮助应对密码分析进展：就如何披露一项破解提供建议、与受影响方沟通、规划密码学韧性。首页唯一的声明链接 /statements/1/ 写着“This statement has not been published yet.”。网址由 Anthropic 工程师 Steve Weis 在 X 上发出（5.2M 次观看），他称自己只是贴链接、不是宣布任何事。",
+      "caveats": "截至 2026-11-30 声明未发布，页面没有提到任何具体原语（ML-KEM/ML-DSA/LWE/RSA/SNARK 均未出现），也没有说是谁发现了什么。成员大多做格密码与零知识证明，网上据此推测“格密码出事”，这是推测不是页面内容。与 ob-0069 Aaronson 提到的“AI 实验室手里压着密码学重磅”、ob-0070 离散对数预印本是否同一件事不明。",
+      "tags": [
+        "密码学",
+        "格密码",
+        "后量子",
+        "CIRG",
+        "Anthropic",
+        "负责任披露"
+      ],
+      "stance": "primary",
+      "thread": "cirg-crypto-incident",
+      "status": "verified",
+      "added_at": "2026-11-30"
+    },
+    {
+      "id": "ob-0072",
+      "category": "industry",
+      "title": "Anthropic Lattice ‘Breakthrough’ Report, But Many Rumors ‘Wrong’: Hodler’s Digest",
+      "source_url": "https://cointelegraph.com/magazine/anthropic-lattice-breakthrough-report-but-many-rumors-wrong-hodlers-digest",
+      "source_type": "news",
+      "authors_or_org": "Cointelegraph Magazine",
+      "date": "2026-11",
+      "summary_zh": "报道 AI 评论员 Andrew Curran 在 X 上称 Anthropic 在 MIT Lattice Frontier 研讨会上展示了格密码分析的重大进展，Anthropic 未确认；CIRG 成员 Vaikuntanathan 称关于 AI 实验室破解密码的部分说法被吹大或“flat out wrong”；Scott Aaronson 称他所听说的进展不会对现役密码系统构成迫在眉睫的危险。",
+      "caveats": "摘要来自搜索结果汇总，尚未逐字核对原文；Curran 的说法是二手爆料。同期加密货币下跌被部分媒体归因于此传言，无证据。",
+      "tags": [
+        "密码学",
+        "格密码",
+        "传言",
+        "Anthropic",
+        "Aaronson"
+      ],
+      "stance": "critical",
+      "thread": "cirg-crypto-incident",
+      "status": "needs_check",
+      "added_at": "2026-11-30"
     }
   ]
 }
