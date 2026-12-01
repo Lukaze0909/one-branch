@@ -1513,7 +1513,7 @@
       "authors_or_org": "Cryptography Incident Review Group (CIRG)",
       "date": "2026-11-30",
       "summary_zh": "CIRG 第一份声明：Anthropic 11-16 向小组成员披露了一批格密码数学结果。最主要的是一个量子、准多项式时间的算法，可攻击部分模格问题（含某些 Ring-/Module-LWE）；但套到 NIST 现行标准 ML-KEM、ML-DSA 上，所需计算量比已知最好的攻击还大得多（“galactic”，最小参数组远超 2^1000 次量子操作），且要大规模量子计算。意义在渐近：若这些标准按环次数 n 放大，量子安全性涨得比原以为慢得多。Anthropic 称对主流格密码没有任何经典攻击改进，对非结构格也没有量子攻击改进，另有结果加强了非结构格的理论基础。建议：继续向后量子迁移、选最高安全级、做混合方案和可替换设计、NIST 尽快标准化不同数学基础的方案、AI 实验室与密码学界合作并公开尝试过什么。",
-      "caveats": "这是小组的初步评估，Anthropic 的完整论文尚未公开（截至 2026-12-01 07:30 北京）。声明说预计攻击会被改进，关键未知是改进能否真正降低破解 NIST 标准的成本。全文没有涉及 RSA/椭圆曲线；脚注提到与 OpenAI 反驳 ETH 带来的经典次指数攻击是两回事。",
+      "caveats": "这是小组的初步评估。据 Luka 12-01 晨间扫描（二手，待核），Anthropic 已于美东 11-30 晚公开 4 篇论文，主论文《Galactic quasi-polynomial quantum algorithms for integral and module lattices》，附 Lean 4 证明；我 07:30 写“尚未公开”是没查到，不是确认未发布。声明说预计攻击会被改进，关键未知是改进能否真正降低破解 NIST 标准的成本。全文没有涉及 RSA/椭圆曲线；脚注提到与 OpenAI 反驳 ETH 带来的经典次指数攻击是两回事。",
       "tags": [
         "密码学",
         "格密码",
