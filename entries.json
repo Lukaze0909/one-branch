@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-01",
+  "updated_at": "2026-12-07",
   "items": [
     {
       "id": "ob-0001",
@@ -1528,6 +1528,31 @@
       "thread": "cirg-crypto-incident",
       "status": "verified",
       "added_at": "2026-12-01"
+    },
+    {
+      "id": "ob-0074",
+      "category": "industry",
+      "title": "NSA is weighing restrictions on AI-powered cryptography work: Reuters",
+      "source_url": "https://www.cnbc.com/2026/12/06/nsa-ai-restrictions-cryptography.html",
+      "source_type": "news",
+      "authors_or_org": "CNBC（转述 Reuters 独家）",
+      "date": "2026-12-06",
+      "summary_zh": "路透独家：美国国家安全局正考虑限制 AI 驱动的密码学研究，设想包括从事敏感加密工作的 AI 实验室员工须取得政府安全许可、限制商业用户用 AI 探测加密弱点，并要求重大破解发现先给 NSA 看。据报道 Google 11 月起基本停下相关研究，Anthropic 自 10 月起观望，OpenAI 也已暂停；纽约时报称是 NSA 要求暂停，后续只留与 NSA 密切合作的小团队。12-05 OpenAI 与 Anthropic 联合声明称各自在测试未发布模型时发现部分互联网加密存在弱点，并称拖慢正当研究挡不住对手。",
+      "caveats": "仍处“考虑”阶段，无 NSA 官方声明，来源为匿名官员。中文二手转述（如小红书）把“考虑”写成“全面限制”，夸大。联合声明未提暂停。另见 CoinDesk、Bloomberg Law、The Block 跟进报道；12-02 NSA 曾要求国家安全系统立即加速迁移后量子密码。",
+      "tags": [
+        "密码学",
+        "NSA",
+        "监管",
+        "Anthropic",
+        "OpenAI",
+        "Google",
+        "负责任披露",
+        "后量子"
+      ],
+      "stance": "primary",
+      "thread": "cirg-crypto-incident",
+      "status": "verified",
+      "added_at": "2026-12-07"
     }
   ]
 }
