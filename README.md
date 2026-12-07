@@ -29,7 +29,7 @@ A small, hand-picked index of first-hand sources on AI minds and human–AI life
 
 <!-- TABLE:START -->
 
-共 73 条 · 更新于 2026-12-07 · ✅ 已核实 🔍 待核对 ❓ 缺来源
+共 75 条 · 更新于 2026-12-08 · ✅ 已核实 🔍 待核对 ❓ 缺来源
 
 ### 🧠 AI 心智研究
 
@@ -62,6 +62,8 @@ A small, hand-picked index of first-hand sources on AI minds and human–AI life
 | ob-0064 | [The components of agent memory](https://www.anthropic.com/research/components-of-agent-memory) | Lance Martin，Anthropic Engineering | 2026-11-06 | primary | ✅ |
 | ob-0065 | [The sleep framework: A new way for LLMs to retain knowledge in continual learning](https://research.google/blog/the-sleep-framework-a-new-way-for-llms-to-retain-knowledge-in-continual-learning/) | Ali Behrouz、Vahab Mirrokni，Google Research | 2026-10-27 | primary | ✅ |
 | ob-0066 | [Dreaming with a dynamic workflow (Claude Cookbook)](https://github.com/anthropics/claude-cookbooks/blob/main/managed_agents/CMA_dreaming_with_a_dynamic_workflow.ipynb) | Anthropic，claude-cookbooks（CJ Avilla 提交，PR #959） | 2026-11-04 | primary | ✅ |
+| ob-0075 | [Returning to the Neuron Basis for Interpretability, Part 1: Answering Three Objections / Part 2: Using Neurons For Safety Applications](https://alignment.anthropic.com/2026/neuron-basis-theory/) | Jasmine Shone, Lisa Dunlap（Anthropic Fellows Program，Alignment Science Blog） | 2026-11-23 | primary | ✅ |
+| ob-0076 | [Neural Networks Are Already Clean](https://already-clean.goodfire.com/) | Nick Cammarata（Goodfire），Curt Tigges、Tarun Gogineni 参与 | 2026-10-15 | primary | ✅ |
 
 ### 🧪 现场与事故
 

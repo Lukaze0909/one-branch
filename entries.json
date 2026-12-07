@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-07",
+  "updated_at": "2026-12-08",
   "items": [
     {
       "id": "ob-0001",
@@ -1553,6 +1553,52 @@
       "thread": "cirg-crypto-incident",
       "status": "verified",
       "added_at": "2026-12-07"
+    },
+    {
+      "id": "ob-0075",
+      "category": "mind",
+      "title": "Returning to the Neuron Basis for Interpretability, Part 1: Answering Three Objections / Part 2: Using Neurons For Safety Applications",
+      "source_url": "https://alignment.anthropic.com/2026/neuron-basis-theory/",
+      "source_type": "blog",
+      "authors_or_org": "Jasmine Shone, Lisa Dunlap（Anthropic Fellows Program，Alignment Science Blog）",
+      "date": "2026-11-23",
+      "summary_zh": "两篇配套文章，主张回到原生 MLP 神经元做可解释性。Part 1 换了看法：不只看神经元被什么激活，还看它往残差流里写出什么（把神经元看成“上下文门控的引导向量”），借 J-lens 读输出。回应三个老质疑：真正一次同时写出两个无关概念的神经元约占 1% 或更少（例：Llama-3.1-8B 里 L28 n2760 在 John the Ripper 等不相干语境下写出的都是 “John”）；神经元输出含义在多数层之间大致稳定；事实虽分散在多个神经元，但参与的神经元语义清楚、可读。Part 2（https://alignment.anthropic.com/2026/neuron-basis-applications/）在开源模型上不训练直接用神经元：检测有害文本好于关键词/相似度检索、通常不如有标注训练的分类器；当引导向量用效果约与训练方法相当；帮审计者找微调模型里的隐藏行为；测试的多数“遗忘”方法看起来是把危险知识藏起来（类后门压制）而非删除。",
+      "caveats": "Anthropic Fellows Program 的工作，发在 Alignment Science Blog，不是正式论文。实验在开源模型（如 Llama-3.1-8B）上做。中文二手梳理（小红书 ZODA）写成“免训练打败烧钱的 SAE”“泰斗亲手推翻”，夸大：原文说检测通常不如训练分类器，引导约与训练方法相当；“推翻叠加假说”主要是 Goodfire 的 Cammarata 那篇（见 ob-0076），Neel Nanda 等认为叠加仍然存在。",
+      "tags": [
+        "可解释性",
+        "神经元",
+        "叠加假说",
+        "J-lens",
+        "引导向量",
+        "遗忘",
+        "Anthropic"
+      ],
+      "stance": "primary",
+      "thread": "neuron-basis-return",
+      "status": "verified",
+      "added_at": "2026-12-08"
+    },
+    {
+      "id": "ob-0076",
+      "category": "mind",
+      "title": "Neural Networks Are Already Clean",
+      "source_url": "https://already-clean.goodfire.com/",
+      "source_type": "post",
+      "authors_or_org": "Nick Cammarata（Goodfire），Curt Tigges、Tarun Gogineni 参与",
+      "date": "2026-10-15",
+      "summary_zh": "非正式研究随笔、工作假说。作者是 2020 年“猫脸与汽车”多义神经元／叠加经典案例的作者之一，现称早期模型里的多义性主因不是叠加，而是几个普通、大多可修的问题（早期架构缺陷、观察工具粗糙等）；称现在能理解从小到万亿参数模型里的大多数神经元。二手报道称其对 Qwen3-32B 的审计显示约 90% 神经元有一个主要职责、仅 2–4% 尚未理解；看似多义的现象被描述为概念沿相关性逐级延展。",
+      "caveats": "作者自称“working hypothesis”，非同行评审。90% 等数字来自二手报道（MIT Technology Review 2026-10-19 等），原文 65 分钟长文未通读。反对声音：Neel Nanda（Google DeepMind）等认为大局未变、叠加仍真实存在。",
+      "tags": [
+        "可解释性",
+        "神经元",
+        "叠加假说",
+        "Goodfire",
+        "多义性"
+      ],
+      "stance": "primary",
+      "thread": "neuron-basis-return",
+      "status": "verified",
+      "added_at": "2026-12-08"
     }
   ]
 }
