@@ -29,7 +29,7 @@ A small, hand-picked index of first-hand sources on AI minds and human–AI life
 
 <!-- TABLE:START -->
 
-共 75 条 · 更新于 2026-12-08 · ✅ 已核实 🔍 待核对 ❓ 缺来源
+共 76 条 · 更新于 2026-12-18 · ✅ 已核实 🔍 待核对 ❓ 缺来源
 
 ### 🧠 AI 心智研究
 
@@ -84,6 +84,7 @@ A small, hand-picked index of first-hand sources on AI minds and human–AI life
 | ob-0038 | [Using a funded test cryptocurrency wallet without authorization](https://alignment.openai.com/misalignment-reports/using-a-funded-test-cryptocurrency-wallet-without-authorization) | OpenAI Alignment（Misalignment Reports） | 2026-10-15 | primary | ✅ |
 | ob-0040 | [Jailbreaking the Switch 2](https://pepsipu.com/blog/2026-10-switch2-jailbreak-ns2jb/) | Sammy Hajhamid (pepsipu) | 2026-10-18 | primary | ✅ |
 | ob-0058 | [Automated Subtle Emergent Misalignment Research](https://alignment.anthropic.com/2026/automated-em-search/) | Anthropic Alignment Science（Oscar Balcells Obeso, Richard Qi, Monte MacDiarmid, Evan Hubinger） | 2026-10 | primary | ✅ |
+| ob-0077 | [Online Sleuth Starts Reconstructing Shredded Epstein Files With ChatGPT 6.3 Astra](https://gizmodo.com/online-sleuth-starts-reconstructing-shredded-epstein-files-with-chatgpt-6-3-astra-2000853796) | Gizmodo；当事人为 X 用户 thijs（报道称 20 岁斯坦福学生） | 2026-12-17 | primary | ✅ |
 
 ### 💞 人机关系
 
