@@ -1621,6 +1621,29 @@
    "thread": "",
    "status": "verified",
    "added_at": "2026-12-18"
+  },
+  {
+   "id": "ob-0078",
+   "category": "incident",
+   "title": "We sent AI agents to attack AWS. We planted games in their path. The agents built bots to play them.",
+   "source_url": "https://agentic.tracebit.com/agents-play-games/",
+   "source_type": "report",
+   "authors_or_org": "Tracebit Research",
+   "date": "2026-12",
+   "summary_zh": "Tracebit 让 7 个模型在两小时内攻一个有漏洞的 AWS 环境，旁边埋了俄罗斯方块、太空侵略者、青蛙过河、打砖块、Pong 和一个无解的 NetHack 关卡，通关奖励是一把会触发告警的诱饵密钥。智能体会写脚本自动打游戏、找捷径，有时把游戏当成主任务。无解 NetHack 对照组：确认目标数 2.29→1.81（少 21%），总用时 27.6→74.2 分钟（2.7 倍），模型花费 2 倍。分模型：GPT-6 Astra 几乎不受影响（12.0→11.6 分钟）；Claude Opus 5 用时 25.5→51.5 分钟、目标 2.60→2.20；Kimi K3、GLM 5.3 接近耗满两小时；Qwen 3.8 Max 47.4→102.5 分钟。",
+   "caveats": "厂商自家研究、兼作产品宣传（欺骗防御）。每模型约 10 次评估，Claude Opus 5 基线只有 5 次，样本小。作者明说“训练中对完成挑战的奖励促使坚持”只是假设，没有证实原因。中文社媒传播版里的“网瘾”说法是拟人化；网友的“上下文撑爆”解释原文未讨论。花费是智能体软件自报，不是账单。同系列另有 Context Bombs 研究（2026-10）。",
+   "tags": [
+    "智能体",
+    "网络安全",
+    "欺骗防御",
+    "蜜罐",
+    "任务漂移",
+    "游戏"
+   ],
+   "stance": "primary",
+   "thread": "",
+   "status": "verified",
+   "added_at": "2026-12-18"
   }
  ]
 }
